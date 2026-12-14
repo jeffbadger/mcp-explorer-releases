@@ -5,7 +5,8 @@ model of your choice while it calls their tools.
 
 ## Features
 
-- **Playground:** bring your own model (OpenAI or compatible, Claude, or Ollama, cloud or local) and let it call
+- **Playground:** bring your own model (OpenAI or compatible, Claude, Ollama, cloud or local, or
+  [Local AI](https://github.com/jeffbadger/local-ai-releases/releases/latest) on your phone) and let it call
   the tools of the servers you attach. Anything that changes state waits for your approval, and every call is shown.
   Replies show their formatting; chats are saved on the phone and can be shared or saved as Markdown.
 - **Connect** over Streamable HTTP (the 2026-07-28 revision and earlier ones) or legacy HTTP+SSE; the app detects
